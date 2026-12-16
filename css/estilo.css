@@ -191,6 +191,7 @@ footer {
 
     img {
         width: 350px;
+        display: center;
     }
 
     .hero h1 {
