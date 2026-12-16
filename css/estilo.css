@@ -183,7 +183,7 @@ footer {
     border-top: 1px solid #18181b;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 500px) {
     nav {
         flex-direction: column;
         gap: 1rem;
