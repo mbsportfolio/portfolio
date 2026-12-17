@@ -80,6 +80,11 @@ img {
     height: 100%;
 }
 
+video {
+    width: 1000px;
+    height: 100%;
+}
+
 h2 {
     font-size: 2rem;
     margin-bottom: 2rem;
